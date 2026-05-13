@@ -19,6 +19,8 @@ qt_add_executable(search_engine_pro
     include/ErrorOutput.h
     include/invertedindex.h
     src/invertedindex.cpp
+    include/SearchServer.h
+    src/SearchServer.cpp
 )
 
 include_directories(${PROJECT_NAME} PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/include)
